@@ -1,5 +1,5 @@
 [project]
-name = "a-share-mcp"
+name = "iflow-mcp_a-share-mcp"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -41,3 +41,6 @@ dependencies = [
     "tzdata>=2025.2",
     "uvicorn>=0.34.2",
 ]
+
+[project.scripts]
+a-share-mcp = "mcp_server:main"
